@@ -12,11 +12,13 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+export const revalidate = 43200; // 12 hours (in seconds)
+
 export const metadata: Metadata = {
-  title: "Melvin Jones Repol - Coding Activity",
-  description:
-    "Explore coding activity & top languages powered by WakaTime.",
+  title: "Coding Activity | Melvin Jones Repol",
+  description: "Explore coding activity & top languages powered by WakaTime.",
 };
+
 export default function RootLayout({
   children,
 }: Readonly<{
